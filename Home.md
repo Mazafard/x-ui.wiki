@@ -18,7 +18,7 @@ If you need more language options ,please open a issue and let me know that
 - support telegram bot notify and control
 - more functions in control menu  
 
-for more detailed usages,plz see [WIKI](https://github.com/mazafard/x-ui/wiki)
+for more detailed usages, please see [WIKI](https://github.com/mazafard/x-ui/wiki)
 
 # installation
 Make sure your system `bash` and `curl` and `network` are ready,here we go
@@ -105,7 +105,3 @@ if you want to purchase some virtual servers, you can purchase by my aff link:
 - 2022.04.12：Optimize Telegram bot notify,more human friendly
 - 2022.04.06：Add cert issue function，optimize installation/update and add telegram bot notify
 
-
-## Stargazers over time
-
-[![Stargazers over time](https://starchart.cc/mazafard/x-ui.svg)](https://starchart.cc/FranzKafkaYu/x-ui)
